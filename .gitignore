@@ -1,0 +1,26 @@
+# Nothing generated, exported or secret belongs in this repo.
+*.log
+*.csv
+*.xlsx
+*.json
+.env
+.env.*
+.vercel/
+__pycache__/
+*.pyc
+~$*
+Thumbs.db
+.DS_Store
+
+# Evidence is kept outside version control; these folders stay as placeholders.
+05_Evidence/EXECUTION_LOGS/*
+05_Evidence/MCP_OUTPUTS/*
+05_Evidence/QUERY_RESULTS/*
+05_Evidence/SCREENSHOTS/*
+!05_Evidence/**/.gitkeep
+
+# Built dashboard: 15.9 MB with live commercial figures baked in. Rebuild it with
+# build_indirect.py; never commit it. (Three copies were staged on 2026-12-31.)
+10_Indirect_Sales/indirect-sales-analysis.html
+11_Indirect_Sales_App/public/index.html
+11_Indirect_Sales_App/public/dashboard.html
